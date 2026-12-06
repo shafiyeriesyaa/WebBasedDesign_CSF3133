@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Age Calculator</title>
+</head>
+<body>
+
+    <script>
+        // 1. Ask for user's name
+        let name = prompt("Enter your name:");
+
+        // 2. Ask for year of birth
+        let year = prompt("Enter your year of birth:");
+
+        // 3. Calculate age
+        let age = 2026 - Number(year);
+
+        // 4. Ask for confirmation
+        let answer = confirm("Show your age?");
+
+        // 5. Display the result
+        if (answer == true) {
+            alert("Hi " + name + ", you are " + age + " years old.");
+        } else {
+            alert("Okay, bye!");
+        }
+    </script>
+
+</body>
+</html>
